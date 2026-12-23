@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEMORE · 혼자 원리부터 이해하는 수학</title>
+  <meta name="description" content="공식 외우기 전에 그림과 원리부터 이해하는 중학 수학 개념서 SEMORE. 제곱근 12쪽 무료 맛보기 PDF를 바로 받아 보세요.">
+  <meta property="og:title" content="SEMORE · 제곱근 12쪽 무료 맛보기">
+  <meta property="og:description" content="학원은 진도 나가기 바쁘고, 설명 들어도 아이는 모르고… 그림과 원리부터 이해하는 수학 개념서">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg2: #1e293b;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #facc15;
+      --accent-dark: #eab308;
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --line: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+      background: linear-gradient(165deg, var(--bg) 0%, var(--bg2) 55%, #111827 100%);
+      color: var(--card);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 36px 18px 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(250, 204, 21, 0.14);
+      border: 1px solid rgba(250, 204, 21, 0.4);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .profile {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo {
+      width: 84px;
+      height: 84px;
+      border-radius: 24px;
+      background: #ffffff;
+      color: #4f46e5;
+      display: grid;
+      place-items: center;
+      font-size: 38px;
+      font-weight: 800;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+      letter-spacing: -0.04em;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .bio {
+      font-size: 15px;
+      line-height: 1.55;
+      color: #cbd5e1;
+      max-width: 340px;
+    }
+    .links {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 6px;
+    }
+    .btn {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      width: 100%;
+      padding: 18px 20px;
+      border-radius: 18px;
+      text-decoration: none;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+      box-shadow: 0 12px 28px rgba(250, 204, 21, 0.28);
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-primary .sub { color: #334155; }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.14); }
+    .btn-secondary .sub { color: #94a3b8; }
+    .btn-disabled {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px dashed rgba(255, 255, 255, 0.18);
+      color: #94a3b8;
+      cursor: default;
+      pointer-events: none;
+    }
+    .btn-title {
+      font-size: 16px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      letter-spacing: -0.01em;
+    }
+    .sub {
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .note {
+      width: 100%;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+      font-size: 13.5px;
+      line-height: 1.6;
+      text-align: center;
+    }
+    .note strong { color: #f8fafc; }
+    footer {
+      margin-top: 8px;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badge">혼자 공부하는 개념책</div>
+
+    <header class="profile">
+      <div class="logo" aria-hidden="true">√2</div>
+      <h1>SEMORE 수학</h1>
+      <p class="bio">
+        공식 외우고 문제만 푸는 책 아닙니다.<br>
+        <strong>그림과 원리부터</strong> 스스로 이해하도록 만들었습니다.
+      </p>
+    </header>
+
+    <section class="links" id="link-list" aria-label="주요 링크"></section>
+
+    <div class="note">
+      <strong>맛보기 보신 후</strong><br>
+      어느 부분이 쉬웠는지, 어디서 막혔는지<br>
+      영상 댓글로 솔직하게 남겨 주세요! 다음 권에 반영합니다.
+    </div>
+
+    <footer>© SEMORE · 무료 맛보기 배포 페이지</footer>
+  </main>
+
+  <script>
+    // 앞으로 버튼 추가·수정할 때는 아래 배열만 바꾸면 끝!
+    const LINKS = [
+      {
+        title: "제곱근 12쪽 무료 맛보기 PDF 받기",
+        sub: "로그인 없이 바로 열람 · 1.7MB",
+        url: "https://drive.google.com/file/d/1XlSenBqoqY9Go2ZCO0mUnUusJrmjAtyt/view?usp=drive_link",
+        style: "primary",
+        arrow: "→"
+      },
+      {
+        title: "제곱근 57쪽 전체 교재 (준비 중)",
+        sub: "혼자 끝내는 원리 개념서 · 곧 오픈",
+        url: "",
+        style: "disabled",
+        arrow: ""
+      },
+      {
+        title: "다음 단원 / 후기 남기기",
+        sub: "영상 댓글에 남겨 주시면 다음 권 제작에 반영해요",
+        url: "",
+        style: "secondary",
+        arrow: ""
+      }
+    ];
+
+    const list = document.getElementById("link-list");
+    for (const item of LINKS) {
+      const el = document.createElement(item.url ? "a" : "div");
+      el.className = `btn btn-${item.style}`;
+      if (item.url) {
+        el.href = item.url;
+        el.target = "_blank";
+        el.rel = "noopener noreferrer";
+      }
+      el.innerHTML = `
+        <span class="btn-title"><span>${item.title}</span><span>${item.arrow}</span></span>
+        <span class="sub">${item.sub}</span>
+      `;
+      list.appendChild(el);
+    }
+  </script>
+</body>
+</html>
